@@ -33,7 +33,7 @@ _cmd_create_capture_stdout() {
   local before
   before=$(git worktree list --porcelain)
 
-  run bash -c 'printf "%s\n" --detach | "$1" new --from HEAD --no-fetch --no-copy --no-hooks --no-sparse' _ "$PROJECT_ROOT/bin/gtr"
+  run bash -c 'printf "%s\n" --detach | "$1" new --from HEAD --no-fetch --no-copy --no-hooks --no-sparse' _ "$PROJECT_ROOT/bin/wtr"
 
   [ "$status" -ne 0 ]
   [[ "$output" == *"Branch name cannot start with a dash"* ]]
